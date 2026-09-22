@@ -19,6 +19,7 @@ bibliography: references.bib
 | DSHARP          | SEQ       | KC        | d-DNNF  | MuiseEtAl12a                   | [Sources](https://github.com/QuMuLab/dsharp)                               | GPL2    |
 | Ganak           | SEQ       | CC        |         | SharmaEtAl19a                  | [Sources](https://github.com/meelgroup/ganak)                              | MIT     |
 | GPMC            | SEQ       | CC        |         | na                             | [Sources](https://git.trs.css.i.nagoya-u.ac.jp/k-hasimt/GPMC)              | MIT     | 
+| ExactMC         | SEQ       | KC        | CCDD    | na                             | [Sources](https://github.com/meelgroup/kcbox)                              | MIT     | 
 | miniC2D         | SEQ       | KC        | SDD     | OztokDarwiche15a               | [Binaries](http://reasoning.cs.ucla.edu/minic2d/)                          | na      |
 | mcTW            | SEQ       | DP        |         | na                             | [Sources](https://github.com/swacisko/mc-2020)                             | MIT     |
 | ProCount        | SEQ       | DP        | PTW     | DudekPhanVardi21               | [Sources](https://github.com/vardigroup/DPMC)                              | MIT     |
@@ -47,6 +48,7 @@ bibliography: references.bib
 | c2d             | SEQ       | KC        | d-DNNF  | Darwiche04a                    | [Binaries](http://reasoning.cs.ucla.edu/c2d/download.php)                  | na      |
 | d4              | SEQ       | KC        | d-DNNF  | LagniezMarquis17a              | [Sources](https://github.com/crillab/d4)                                   | na      |
 | DPMC            | SEQ       | DP        | PTW     | DudekPhanVardi20a              | [Sources](https://github.com/vardigroup/DPMC)                              | MIT     | 
+| ExactMC         | SEQ       | KC        | CCDD    | na                             | [Sources](https://github.com/meelgroup/kcbox)                              | MIT     | 
 | Ganak           | SEQ       | CC        |         | SharmaEtAl19a                  | [Sources](https://github.com/meelgroup/ganak)                              | MIT     |
 | gpusat          | PAR       | DP        | PTW/ITW | FichteHecherZisser19a          | [Sources](https://github.com/daajoe/GPUSAT)                                | GPL3    |
 | TensorOrder2    | PAR       | DP        |         | DudekVardi20                   | [Sources](https://github.com/vardigroup/TensorOrder)                       | MIT     |
